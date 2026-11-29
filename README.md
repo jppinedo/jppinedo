@@ -1,7 +1,7 @@
 <!-- BANNER (design TBD — working phrase: "Interfaces are where ideas become real.") -->
 ## About me
 
-I play guitar 🎸, I draw 🎨, I animate 🎬 — and I build software 💻. 
+I play guitar 🎸, I draw 🎨, I animate 🎬 — and I build software 👨‍💻. 
 
 Building things is what I was made for. I'm passionate about technology, and being part of the change it brings to people, but what I enjoy the most is crafting UI: the part of software people actually touch.
 
