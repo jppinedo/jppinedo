@@ -33,7 +33,7 @@ Most of my projects are private — client work stays behind closed doors, and I
 
 → [Live app](https://book-hunt-liard.vercel.app) · [Repository](https://github.com/jppinedo/BookHunt)
 
-## Offline
+## Offline 🌲🌲🌲
 
 <!-- OUTDOORS ILLUSTRATION (design TBD) -->
 
