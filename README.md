@@ -3,7 +3,7 @@
 
 I play guitar 🎸, I draw 🎨, I animate 🎬 — and I build software 💻. 
 
-Building things is what I was made for. I'm passionate about about technology, and being part of the change it brings to people, but what I enjoy the most is crafting UI: the part of software people actually touch.
+Building things is what I was made for. I'm passionate about technology, and being part of the change it brings to people, but what I enjoy the most is crafting UI: the part of software people actually touch.
 
 ## My Journey 🇨🇱 ✈️ 🇺🇸
 I started my career in Chile, building software at companies like Buk and MetLife. 
@@ -39,6 +39,4 @@ Most of my projects are private — client work stays behind closed doors, and I
 
 When I'm not building something on my computer, I'm outside, touching grass. I love hiking, camping, and paddle boarding — and Seattle and the Pacific Northwest are the perfect place for all of it. I'm always ready to head out on an adventure: I have my backpack, my tent, my hiking shoes, and my bear spray. I just hope I never have to use it. 🐻
 
----
-
-The professional version of me lives on [LinkedIn](https://www.linkedin.com/in/juan-pablo-pinedo/). This page is the other one.
+<img alt="footer-banner" src="assets/footer-banner.svg">
