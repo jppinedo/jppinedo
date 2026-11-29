@@ -4,7 +4,8 @@
 
 Software developer. I build interfaces — the part of software people actually touch, and the part I happen to love most.
 
-I started my career in Chile, building software at companies like Buk and MetLife. 🇨🇱 ✈️ 🇺🇸 Now I'm in Seattle <img src="assets/space-needle.svg" height="20" alt="Space Needle">, gaining experience in one of the biggest tech hubs in the world and seeing how software gets made at that scale.
+## My Journey 🇨🇱 ✈️ 🇺🇸
+I started my career in Chile, building software at companies like Buk and MetLife. Now I'm in Seattle <img src="assets/space-needle.svg" height="20" alt="Space Needle">, gaining experience in one of the biggest tech hubs in the world and seeing how software gets made at that scale.
 
 ## What I build
 
