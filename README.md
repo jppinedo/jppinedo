@@ -1,12 +1,16 @@
 <!-- BANNER (design TBD — working phrase: "Interfaces are where ideas become real.") -->
+## About me
 
-## Hi, I'm Juan Pablo 👋
+I play guitar 🎸, I draw 🎨, I animate 🎬 — and I build software 💻. 
 
-Software developer. I build interfaces — the part of software people actually touch, and the part I happen to love most.
+Building things is what I was made for. I'm passionate about about technology, and being part of the change it brings to people, but what I enjoy the most is crafting UI: the part of software people actually touch.
 
 ## My Journey 🇨🇱 ✈️ 🇺🇸
-I started my career in Chile, building software at companies like Buk and MetLife. Now I'm in Seattle <img src="assets/space-needle.svg" height="20" alt="Space Needle">, gaining experience in one of the biggest tech hubs in the world and seeing how software gets made at that scale.
+I started my career in Chile, building software at companies like Buk and MetLife. 
 
+
+<img src="assets/space-needle.svg" height="100" alt="Space Needle" align="left">Now I'm in Seattle, gaining experience in one of the biggest tech hubs in the world and seeing how software gets made at that scale.
+<br clear="both">
 ## What I build
 
 Most of my projects are private — client work stays behind closed doors, and I always have a few ideas of my own simmering. I have an entrepreneurial streak: I love spotting small, annoying parts of everyday life and asking whether technology could make them easier. Some of those ideas stay in the notebook. A couple made it out — those are the public ones:
