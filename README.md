@@ -37,6 +37,11 @@ Most of my projects are private — client work stays behind closed doors, and I
 
 <!-- OUTDOORS ILLUSTRATION (design TBD) -->
 
-When I'm not building something on my computer, I'm outside, touching grass. I love hiking, camping, and paddle boarding — and Seattle and the Pacific Northwest are the perfect place for all of it. I'm always ready to head out on an adventure: I have my backpack, my tent, my hiking shoes, and my bear spray. I just hope I never have to use it. 🐻
+When I'm not building something on my computer, I'm outside, touching grass. I love hiking, camping, and paddle boarding — and Seattle and the Pacific Northwest are the perfect place for all of it. I'm always ready to head out on an adventure:
+
+- I have my backpack 🎒
+- My tent ⛺
+- My hiking shoes 🥾
+- And my bear spray. I just hope I never have to use it. 🐻
 
 <img alt="footer-banner" src="assets/footer-banner.svg">
