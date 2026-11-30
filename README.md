@@ -2,19 +2,26 @@
 
 ## About me
 
-I play guitar 🎸, I draw 🎨, I animate 🎬 — and I build software 👨‍💻. 
+I play guitar 🎸, I draw 🎨, I animate 🎬 — and I build software 👨‍💻.
 
 Building things is what I was made for. I'm passionate about technology, and being part of the change it brings to people, but what I enjoy the most is crafting UI: the part of software people actually touch.
 
 ## My Journey 🇨🇱 ✈️ 🇺🇸
-I started my career in Chile, building software at companies like Buk and MetLife. 
+I started my career in Chile, building software at companies like Buk and MetLife.
 
 
-<img src="assets/space-needle.svg" height="100" alt="Space Needle" align="left">Now I'm in Seattle, gaining experience in one of the biggest tech hubs in the world and seeing how software gets made at that scale.
+<img src="assets/space-needle.svg" height="100" alt="Space Needle" align="left" style="height:100px;width:auto">Now I'm in Seattle, gaining experience in one of the biggest tech hubs in the world and seeing how software gets made at that scale.
 <br clear="both">
+
+## How I work 🧑 🤝 🤖
+
+I have been working with AI since it became available to me, and it has changed the way I build software. A good part of my time goes into prompt and context engineering: writing the skills, rules, and agent documentation that help AI work well inside a codebase.
+
+In some projects I collaborate with several agents at the same time, each one with a different role and function. I configure them and coordinate their work: I provide the plans, the scope of each task, and the architecture, and I review and direct the output. This lets me step back from the code and the small technical tasks, and manage the project at a higher level. For me it is an augmentation of my own capabilities — a way to achieve more, and faster, and to reach levels of software development that would be hard to reach on my own.
+
 ## What I build
 
-Most of my projects are private — client work stays behind closed doors, and I always have a few ideas of my own simmering. I have an entrepreneurial streak: I love spotting small, annoying parts of everyday life and asking whether technology could make them easier. Some of those ideas stay in the notebook. A couple made it out — those are the public ones:
+Most of my projects are private — client work stays behind closed doors, and I always have a few ideas of my own that I want to turn into projects someday. I like looking at parts of everyday life and business processes and thinking about what could be automated or made more efficient with technology. Some of those ideas stay in the notebook. A couple made it out — those are the public ones:
 
 <p>
   <picture>
@@ -24,7 +31,7 @@ Most of my projects are private — client work stays behind closed doors, and I
   </picture>
 </p>
 
-**Lienzo** is my design system. I built it because I was tired of building the same components from scratch for every new application — so instead of starting over each time, I made my own design system. It began as a tool just for me; now I've opened the project up, and as it grows, maybe someone else will build their projects with it too.
+**Lienzo** is my design system. I built it because I was tired of building the same components from scratch for every new application. Now, instead of starting over each time, I have my favorite components ready to use. It began as a tool just for me; now I've opened the project up, and as it grows, maybe someone else will build their projects with it too.
 
 → [lienzo.pinedo.cl](https://lienzo.pinedo.cl/) · [Repository](https://github.com/jppinedo/lienzo)
 
@@ -32,7 +39,7 @@ Most of my projects are private — client work stays behind closed doors, and I
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/bookhunt-lockup-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/bookhunt-lockup-light.png">
-    <img alt="Lienzo" src="assets/bookhunt-lockup-light.png" height="100">
+    <img alt="Lienzo" src="assets/bookhunt-lockup-light.png" height="100" style="height:100px;width:auto">
   </picture>
 </p>
 
