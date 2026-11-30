@@ -51,4 +51,4 @@ When I'm not building something on my computer, I'm outside, touching grass. I l
 - My hiking shoes 🥾
 - And my bear spray. I just hope I never have to use it. 🐻
 
-<img alt="footer-banner" src="assets/footer-banner.svg">
+<img alt="footer-banner" src="assets/github_footer_banner.png">
