@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 200">
+  <!-- spire -->
+  <path fill="#403B37" d="M48.6 2 L51.4 2 L50.7 20 L49.3 20 Z"/>
+  <rect x="45.5" y="18" width="9" height="5" rx="1" fill="#403B37"/>
+  <!-- saucer roof -->
+  <path fill="#E3D3B4" d="M50 21 L27 38 L73 38 Z"/>
+  <!-- brown band -->
+  <rect x="26" y="38" width="48" height="7" rx="2" fill="#7A5C3E"/>
+  <!-- disc -->
+  <rect x="22" y="45" width="56" height="6.5" rx="3.2" fill="#E3D3B4"/>
+  <rect x="29" y="51.5" width="42" height="4" rx="2" fill="#C9AF83"/>
+  <!-- cross braces -->
+  <g fill="#E3D3B4">
+    <rect x="37" y="112" width="26" height="4"/>
+    <rect x="35" y="138" width="30" height="4"/>
+    <rect x="33" y="164" width="34" height="4"/>
+  </g>
+  <!-- legs -->
+  <path fill="#E3D3B4" d="M39.5 55 L45 55 L36.5 197 L27.5 197 Z"/>
+  <path fill="#D8C6A5" d="M60.5 55 L55 55 L63.5 197 L72.5 197 Z"/>
+  <!-- core under saucer -->
+  <ellipse cx="50" cy="66" rx="5.4" ry="13" fill="#403B37"/>
+  <!-- central column -->
+  <rect x="47.4" y="55" width="5.2" height="142" fill="#403B37"/>
+</svg>
