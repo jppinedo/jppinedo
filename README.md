@@ -1,4 +1,5 @@
-<!-- BANNER (design TBD — working phrase: "Interfaces are where ideas become real.") -->
+<img alt="footer-banner" src="assets/github_top_banner@0.5x.png">
+
 ## About me
 
 I play guitar 🎸, I draw 🎨, I animate 🎬 — and I build software 👨‍💻. 
