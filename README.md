@@ -28,7 +28,13 @@ Most of my projects are private — client work stays behind closed doors, and I
 
 → [lienzo.pinedo.cl](https://lienzo.pinedo.cl/) · [Repository](https://github.com/jppinedo/lienzo)
 
-<!-- BOOKHUNT IMAGE (design TBD) -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bookhunt-lockup-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/bookhunt-lockup-light.png">
+    <img alt="Lienzo" src="assets/bookhunt-lockup-light.png" height="100">
+  </picture>
+</p>
 
 **BookHunt** was inspired by my time as a student at Bellevue College, hunting for cheap books. The idea: a network of students selling their books to each other, so the money you spent on a book you only needed for one quarter of classes could come back to you. It's built with Lienzo — search once, compare campus listings against live eBay deals, and see the real total before you buy. And even though it was made for textbooks, it turns out to be a great tool for finding deals on every kind of book.
 
